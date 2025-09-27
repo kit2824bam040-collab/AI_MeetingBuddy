@@ -1,0 +1,13 @@
+Month,Product,Licenses,Revenue,Customer_Type,Trend
+2024-10,Zoho CRM,150,15000,Enterprise,growing
+2024-11,Zoho Books,200,20000,SMB,growing
+2024-12,Zoho Desk,100,10000,Enterprise,stable
+2024-10,Zoho Analytics,75,7500,SMB,declining
+2024-11,Zoho CRM,180,18000,Enterprise,growing
+2024-12,Zoho Books,220,22000,SMB,growing
+2024-10,Zoho Desk,120,12000,Enterprise,stable
+2024-11,Zoho Analytics,85,8500,SMB,declining
+2024-12,Zoho CRM,200,20000,Enterprise,growing
+2024-10,Zoho Books,250,25000,SMB,growing
+2024-11,Zoho Desk,140,14000,Enterprise,stable
+2024-12,Zoho Analytics,95,9500,SMB,declining
